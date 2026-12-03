@@ -8,13 +8,20 @@ Adapted from [santifer/career-ops](https://github.com/santifer/career-ops) for C
 
 ## Install
 
-```bash
-# Local development
-claude --plugin-dir ./career-ops-plugin
+In Claude Code (2.1.275 or later):
 
-# Or clone into your plugins directory
-git clone https://github.com/andrewshwetzer/career-ops-plugin.git
 ```
+/plugin install career-ops --marketplace noblejones8055-sudo/career-ops-plugin-do-not-fork-currently-updating-v2-
+```
+
+Or in two steps:
+
+```
+/plugin marketplace add noblejones8055-sudo/career-ops-plugin-do-not-fork-currently-updating-v2-
+/plugin install career-ops@career-ops-marketplace
+```
+
+Local development: `claude --plugin-dir ./`
 
 ## Quick Start
 
