@@ -1,0 +1,13 @@
+{
+  "name": "career-ops-marketplace",
+  "owner": {
+    "name": "noblejones8055-sudo"
+  },
+  "plugins": [
+    {
+      "name": "career-ops",
+      "source": "./",
+      "description": "Job search copilot for any industry: evaluate postings, tailor resumes, scan portals, track applications."
+    }
+  ]
+}
